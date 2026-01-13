@@ -1,0 +1,62 @@
+# ======================
+# Java
+# ======================
+*.class
+*.jar
+*.war
+*.ear
+*.log
+
+# Diretórios de build
+/bin/
+/out/
+/target/
+/build/
+
+# ======================
+# Maven
+# ======================
+.mvn/timing.properties
+dependency-reduced-pom.xml
+
+# ======================
+# Gradle
+# ======================
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
+gradle-app.setting
+
+# ======================
+# IntelliJ IDEA
+# ======================
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# ======================
+# Eclipse
+# ======================
+.project
+.classpath
+.settings/
+.factorypath
+
+# ======================
+# VS Code
+# ======================
+.vscode/
+
+# ======================
+# OS
+# ======================
+.DS_Store
+Thumbs.db
+
+# ======================
+# Logs e temporários
+# ======================
+*.tmp
+*.swp
+*.bak
